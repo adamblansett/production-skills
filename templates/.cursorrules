@@ -1,0 +1,6 @@
+# Cursor Production Guardrails (.cursorrules)
+
+- Supabase / PostgreSQL: Enable Row-Level Security on every tenant/user table; avoid `USING (true)`; include `WITH CHECK` on `INSERT`/`UPDATE`; never trust client `org_id` without a server membership `EXISTS` check; never expose `service_role` keys to client bundles.
+- Stripe / Billing: Verify raw-body signatures via `stripe.webhooks.constructEvent`; enforce database idempotency on `event.id`; never unlock paid tiers solely in redirect handlers.
+- Reliability & Security: Add explicit timeouts (`AbortSignal.timeout`) to outbound HTTP/LLM calls; validate untrusted payloads at API boundaries with Zod/Pydantic; never use template-interpolated `exec()`; never commit empty `catch {}` blocks.
+- Verification Gate: Run typecheck, lint, tests, and production build after final edits; clean up mutated `process.env` variables with `delete process.env[k]` when originally undefined.

@@ -1,0 +1,33 @@
+{
+  "name": "@adamblansett/production-skills",
+  "version": "1.0.0",
+  "description": "Drop-in Agent Skills and guardrails that stop AI coding agents from shipping broken Supabase RLS, Stripe webhooks, migrations, and prototypes.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/validate-skills.mjs",
+    "check": "node --check scripts/validate-skills.mjs && node scripts/validate-skills.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adamblansett/production-skills.git"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "codex",
+    "supabase",
+    "stripe",
+    "production-readiness",
+    "ai-coding"
+  ],
+  "author": {
+    "name": "Adam Blansett",
+    "url": "https://adamblansett.com"
+  },
+  "license": "MIT",
+  "homepage": "https://adamblansett.com/rescue/",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
