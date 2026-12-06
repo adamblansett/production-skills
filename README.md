@@ -28,10 +28,11 @@ For drop-in project rules, copy [`templates/CLAUDE.md`](templates/CLAUDE.md) or 
 
 ---
 
-## Included Skills (6)
+## Included Skills (7)
 
 | Skill | What It Prevents | Link |
 | :--- | :--- | :--- |
+| **`auth-rbac-guard`** | Unauthenticated Route Handlers, tenant-crossing IDORs, missing server-side RBAC checks, unpinned JWT verification, and SSRF fetches | [SKILL.md](skills/auth-rbac-guard/SKILL.md) |
 | **`supabase-rls-guard`** | Tables missing `ENABLE ROW LEVEL SECURITY`, `USING (true)` policies, missing `WITH CHECK` clauses, client-trusted `org_id` IDORs, exposed `service_role` keys | [SKILL.md](skills/supabase-rls-guard/SKILL.md) |
 | **`stripe-webhook-guard`** | Unverified webhook signatures, `await req.json()` instead of raw bytes, duplicate webhook double-credits, granting Pro plans inside `/success` redirects | [SKILL.md](skills/stripe-webhook-guard/SKILL.md) |
 | **`production-readiness-audit`** | Evidence-backed 4-pillar review (Security 30%, Reliability 30%, Architecture 20%, Observability 20%) requiring `filePath:line` proof & copy-paste patches | [SKILL.md](skills/production-readiness-audit/SKILL.md) |
