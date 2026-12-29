@@ -28,7 +28,7 @@ For drop-in project rules, copy [`templates/CLAUDE.md`](templates/CLAUDE.md) or 
 
 ---
 
-## Included Skills (7)
+## Included Skills (10) — v2.0.0
 
 | Skill | What It Prevents | Link |
 | :--- | :--- | :--- |
@@ -39,6 +39,9 @@ For drop-in project rules, copy [`templates/CLAUDE.md`](templates/CLAUDE.md) or 
 | **`zero-downtime-migrations`** | `ACCESS EXCLUSIVE` table locks, blocking `CREATE INDEX` statements, missing `lock_timeout`, unsafe column renames | [SKILL.md](skills/zero-downtime-migrations/SKILL.md) |
 | **`self-hosted-llm-sizing`** | OOM GPU provisioning (weights + KV-cache under concurrency + 12% overhead), Ollama vs. vLLM break-even, `pgvector` HNSW index RAM | [SKILL.md](skills/self-hosted-llm-sizing/SKILL.md) |
 | **`evidence-before-done`** | Agents claiming "tests pass" without running post-edit checks, env-var leaks in `try / finally`, or relaxed assertions | [SKILL.md](skills/evidence-before-done/SKILL.md) |
+| **`k8s-helm-security-guard`** | Privileged/root containers, writable rootfs, missing `NetworkPolicy` or resource limits, `:latest` tags, overbroad RBAC, and unattested images (`K8S-001`–`K8S-006`) | [SKILL.md](skills/k8s-helm-security-guard/SKILL.md) |
+| **`laravel-zero-downtime-migrations`** | Blocking Laravel DDL inside transactions, missing `lock_timeout`, unindexed Postgres FKs, in-migration bulk backfills, and unsafe column drops (`LMIG-001`–`LMIG-008`) | [SKILL.md](skills/laravel-zero-downtime-migrations/SKILL.md) |
+| **`flutter-offline-sync-guard`** | Lost offline edits, duplicate retries without `Idempotency-Key`, silent sync failures, uncalibrated clock conflicts, and broken WASM web builds | [SKILL.md](skills/flutter-offline-sync-guard/SKILL.md) |
 
 ---
 
