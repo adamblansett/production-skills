@@ -4,3 +4,6 @@
 - Stripe / Billing: Verify raw-body signatures via `stripe.webhooks.constructEvent`; enforce database idempotency on `event.id`; never unlock paid tiers solely in redirect handlers.
 - Reliability & Security: Add explicit timeouts (`AbortSignal.timeout`) to outbound HTTP/LLM calls; validate untrusted payloads at API boundaries with Zod/Pydantic; never use template-interpolated `exec()`; never commit empty `catch {}` blocks.
 - Verification Gate: Run typecheck, lint, tests, and production build after final edits; clean up mutated `process.env` variables with `delete process.env[k]` when originally undefined.
+- Kubernetes / Helm: Never ship `privileged: true` or `:latest` tags; enforce `runAsNonRoot`, `readOnlyRootFilesystem`, `capabilities.drop: ["ALL"]`, explicit CPU/memory limits, default-deny `NetworkPolicy`, and least-privilege RBAC.
+- Laravel Migrations: Use `$withinTransaction = false` for Postgres `CREATE INDEX CONCURRENTLY`, set `lock_timeout`, index foreign keys on Postgres, avoid single-deploy renames/drops, and run backfills in chunked jobs.
+- Flutter Offline Sync: Persist entity + outbox atomically in Drift with stable `Idempotency-Key`, handle DLQ + deterministic conflicts, and use conditional native/WASM web imports (`package:drift/wasm.dart`).
