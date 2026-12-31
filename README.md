@@ -6,6 +6,9 @@
 
 Works with **Claude Code**, **Cursor**, **OpenAI Codex CLI**, **Antigravity / Gemini CLI**, and any agent that reads `SKILL.md`, `CLAUDE.md`, or `.cursorrules`.
 
+> **Important Agent Skills Disclaimer (Review All AI-Generated Code):**
+> `production-skills` provides guardrail prompts and agent skills **"as is"**, without warranty of any kind, under the MIT License. These skills **do not guarantee complete vulnerability detection, regulatory compliance, zero-downtime safety, or production readiness**; independently review and test all AI-generated code, RLS policies, webhooks, and migrations before production deployment.
+
 ---
 
 ## Install in 5 Seconds
