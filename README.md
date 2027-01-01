@@ -8,6 +8,8 @@ Works with **Claude Code**, **Cursor**, **OpenAI Codex CLI**, **Antigravity / Ge
 
 > **Important Agent Skills Disclaimer (Review All AI-Generated Code):**
 > `production-skills` provides guardrail prompts and agent skills **"as is"**, without warranty of any kind, under the MIT License. These skills **do not guarantee complete vulnerability detection, regulatory compliance, zero-downtime safety, or production readiness**; independently review and test all AI-generated code, RLS policies, webhooks, and migrations before production deployment.
+> **AI & Automated Output Notice:** AI models and automated tools can make mistakes—outputs may be inaccurate, incomplete, outdated, or hallucinated and do not constitute financial, investment, accounting, tax, legal, or other professional advice. Always verify results independently with a qualified professional before acting or relying on them.
+> **No Liability (Use at Your Own Risk):** Neither the author nor any contributors shall be held liable for any direct, indirect, incidental, consequential, financial, or other damages, losses, penalties, or decisions arising from the use of or reliance on this software or its outputs.
 
 ---
 
